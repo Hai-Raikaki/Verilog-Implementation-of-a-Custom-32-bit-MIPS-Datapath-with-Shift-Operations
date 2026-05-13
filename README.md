@@ -1,0 +1,2 @@
+# Verilog-Implementation-of-a-Custom-32-bit-MIPS-Datapath-with-Shift-Operations
+A Verilog-based 32-bit Single-Cycle MIPS CPU. This project extends the standard MIPS architecture with a custom word-addressed memory structure, an integrated barrel shifter, and support for advanced R-type instructions.
