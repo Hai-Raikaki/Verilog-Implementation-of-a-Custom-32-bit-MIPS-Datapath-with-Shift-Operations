@@ -3,3 +3,4 @@
 - Course: **Digital System Design**
 - Group size: 3
 - My role: Develop, fix and evaluate the verilog program.
+- Tool: https://www.edaplayground.com/ 
