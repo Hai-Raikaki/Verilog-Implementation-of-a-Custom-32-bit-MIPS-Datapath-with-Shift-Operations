@@ -6,9 +6,3 @@
 - Tool: ModelSim & edaplayground.com
 - Project duration: Dec 2021 - Jan 2022
 
-<p align="center">
-<img width="1873" height="531" alt="image" src="https://github.com/user-attachments/assets/28974738-1643-4e87-93df-fa75802ab81a" />
-</p>
-<p align="center">
-<img width="1478" height="735" alt="image" src="https://github.com/user-attachments/assets/e51be62c-15c4-4a50-8613-486aa17a82f4" />
-</p>
