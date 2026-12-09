@@ -3,6 +3,11 @@
 - Course: **Digital System Design**
 - Group size: 3
 - My role: Develop, fix and evaluate the verilog program.
-- Tool: ModelSim & edaplayground.com
+- Tool: ModelSim
 - Project duration: Dec 2021 - Jan 2022
 
+<p align="center">
+<img width="1920" height="999" alt="image" src="https://github.com/user-attachments/assets/26067169-f870-4295-9552-f69db600700d" />
+</p>
+
+<h4 align="center">Simulation result </h4>
